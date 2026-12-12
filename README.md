@@ -1,7 +1,10 @@
  RAG-Based Customer Support Agent
 
  Description
-This lab demonstrates a **Retrieval-Augmented Generation (RAG)** customer support chatbot for TechKart.
+ **Retrieval-Augmented Generation (RAG)** customer support chatbot for TechKart.
+ An Agentic AI customer support agent that identifies the
+ customer’s intent and collects the required details.
+ The agent retrieve order information and return policies using tools or a sample database.
 
 The application:
 
